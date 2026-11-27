@@ -1,0 +1,7 @@
+列表
+
+[02_lists_p1] 列表可以保存多个元素，例如 words = ["学习", "Python"]。列表是可变对象，可以修改其中的元素。
+
+[02_lists_p2] words.append("文本") 会把一个元素添加到列表末尾。words.extend(["分析", "统计"]) 会把给定可迭代对象中的元素逐个添加到列表中。
+
+[02_lists_p3] words.pop() 会删除并返回最后一个元素。words.sort() 对原列表进行排序，返回值是 None。因此执行 result = words.sort() 后，result 的值是 None，排序结果保存在 words 中。

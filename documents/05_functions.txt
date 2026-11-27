@@ -1,0 +1,7 @@
+函数
+
+[05_functions_p1] 使用 def 关键字定义函数，例如 def count_words(words):。函数体需要缩进。调用函数时传入的参数可以供函数体使用。
+
+[05_functions_p2] return 用于把结果交给调用函数的代码。例如 return counts 会返回变量 counts 当前保存的值。执行 return 后，这一次函数调用结束。
+
+[05_functions_p3] 函数运行到末尾而没有执行 return 时，会返回 None。print() 用于显示内容，所以只在函数里打印结果，并不等同于返回该结果。

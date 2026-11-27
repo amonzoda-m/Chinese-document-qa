@@ -1,0 +1,7 @@
+字典
+
+[03_dictionaries_p1] 字典通过键和值保存信息，例如 counts = {"学习": 3, "Python": 2}。在词频统计中，可以用词语作为键，用出现次数作为值。
+
+[03_dictionaries_p2] word in counts 检查的是 word 是否为字典中的键。若一个词第一次出现，可以执行 counts[word] = 1；若它已经存在，可以执行 counts[word] += 1。
+
+[03_dictionaries_p3] counts["未知词"] 在键不存在时会引发 KeyError。counts.get("未知词", 0) 在键不存在时返回指定的默认值 0。
