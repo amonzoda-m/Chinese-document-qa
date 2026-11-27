@@ -1,0 +1,14 @@
+﻿id,question,expected_action,reference_answer,evidence_id
+q01,字符串中的第一个字符对应哪个索引？,answer,第一个字符的索引是 0。,01_strings_p2
+q02,"为什么不能通过 text[0] = ""我"" 修改字符串？",answer,字符串是不可变对象，不能通过索引赋值来修改其中一个字符。,01_strings_p3
+q03,append 和 extend 在添加元素时有什么区别？,answer,append 添加一个元素；extend 把可迭代对象中的元素逐个添加。,02_lists_p2
+q04,执行 result = words.sort() 后，result 和 words 分别是什么情况？,answer,result 是 None；words 保存原地排序后的列表。,02_lists_p3
+q05,word in counts 检查的是字典的键还是值？,answer,检查 word 是否为字典中的键。,03_dictionaries_p2
+q06,"如果字典没有“未知词”这个键，counts.get(""未知词"", 0) 返回什么？",answer,返回 0。,03_dictionaries_p3
+q07,想保留文件原来的内容并在末尾继续写入，应该使用什么模式？,answer,"使用 ""a"" 模式。",04_files_p2
+q08,函数执行结束但没有执行 return 时，返回什么？,answer,返回 None。,05_functions_p3
+q09,jieba 的中文分词具体使用哪些算法？,insufficient_evidence,提供的五份文档没有介绍 jieba 分词算法，无法根据这些文档回答。,
+q10,如何使用 pandas 的 read_csv 函数读取 CSV 文件？,insufficient_evidence,提供的五份文档没有介绍 pandas 或 read_csv，无法根据这些文档回答。,
+q11,想把一批数据逐个加入现有列表，应选择哪个方法？,answer,使用 extend 方法把可迭代对象中的元素逐个添加到列表中,02_lists_p2
+q12,怎样写日志才能让昨天的记录不被今天的内容覆盖？,answer,使用追加模式 a 在文件末尾写入并保留已有内容,04_files_p2
+q13,一个函数运行完了，却没有给出返回值，调用者会得到什么？,answer,返回 None。,05_functions_p3

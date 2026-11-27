@@ -1,0 +1,4 @@
+Start with README.md for installation, usage and evaluation commands.
+See RESULTS.md for measured results and known failure cases.
+The corpus contains 5 Chinese teaching summaries and 15 labeled paragraphs.
+Reference answers and evidence IDs are evaluation labels, not model inputs.

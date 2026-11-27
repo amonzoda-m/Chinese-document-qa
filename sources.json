@@ -1,0 +1,31 @@
+{
+  "purpose": "开发样例，用于理解流程与调试；不作为最终测试集。",
+  "provenance": "五篇短文均为根据 Python 官方文档撰写的教学摘要，不是官方原文。",
+  "sources": [
+    {
+      "file": "01_strings.txt",
+      "title": "字符串",
+      "source_url": "https://docs.python.org/zh-cn/3/tutorial/introduction.html"
+    },
+    {
+      "file": "02_lists.txt",
+      "title": "列表",
+      "source_url": "https://docs.python.org/zh-cn/3/tutorial/datastructures.html"
+    },
+    {
+      "file": "03_dictionaries.txt",
+      "title": "字典",
+      "source_url": "https://docs.python.org/zh-cn/3/tutorial/datastructures.html"
+    },
+    {
+      "file": "04_files.txt",
+      "title": "文本文件读写",
+      "source_url": "https://docs.python.org/zh-cn/3/tutorial/inputoutput.html"
+    },
+    {
+      "file": "05_functions.txt",
+      "title": "函数",
+      "source_url": "https://docs.python.org/zh-cn/3/tutorial/controlflow.html"
+    }
+  ]
+}

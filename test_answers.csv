@@ -1,0 +1,10 @@
+﻿id,question,top_k,expected_action,reference_answer,evidence_id,context,model_answer
+t01,text[0:2] 会包含索引为 2 的字符吗？,1,answer,不会；切片包含起始索引但不包含结束索引。,01_strings_p2,[01_strings_p2] 字符串中的字符可以通过索引访问，第一个字符的索引是 0。切片可以取得字符串的一部分，例如 text[0:2] 表示从索引 0 开始，到索引 2 之前的内容。,不会。text[0:2] 表示从索引 0 开始，到索引 2 之前的内容，因此不包含索引为 2 的字符。
+t02,怎样取出列表最后一个元素并同时把它从列表中删除？,1,answer,使用 pop 方法；它删除并返回最后一个元素。,02_lists_p3,[02_lists_p3] words.pop() 会删除并返回最后一个元素。words.sort() 对原列表进行排序，返回值是 None。因此执行 result = words.sort() 后，result 的值是 None，排序结果保存在 words 中。,使用 words.pop() 可以取出并删除列表最后一个元素。
+t03,直接用方括号访问字典里不存在的键会发生什么？,1,answer,会引发 KeyError。,03_dictionaries_p3,"[03_dictionaries_p1] 字典通过键和值保存信息，例如 counts = {""学习"": 3, ""Python"": 2}。在词频统计中，可以用词语作为键，用出现次数作为值。",提供的资料不足以回答这个问题。
+t04,打开一个已经存在的文件时选择 w 模式会怎样影响旧内容？,1,answer,原有内容会被清空。,04_files_p2,"[04_files_p2] 模式 ""r"" 用于读取文件。模式 ""w"" 用于写入文件，如果文件已经存在，它会先清空原有内容。模式 ""a"" 用于在文件末尾追加内容。","选择 ""w"" 模式会先清空原有内容。"
+t05,with 代码块里发生异常时文件还会关闭吗？,1,answer,会；离开 with 代码块时文件会自动关闭。,04_files_p3,"[04_files_p3] 使用 with open(""sample.txt"", ""r"", encoding=""utf-8"") as file: 打开文件后，可以在代码块中调用 file.read() 读取内容。离开 with 代码块时，文件会自动关闭，即使代码块中发生异常也会执行关闭操作。","是的，with 代码块里发生异常时文件还会关闭。  
+引用段落：[04_files_p3] 中提到“即使代码块中发生异常也会执行关闭操作”。"
+t06,执行 return 后当前这次函数调用还会继续运行吗？,1,answer,不会；执行 return 后当前函数调用结束。,05_functions_p2,[05_functions_p2] return 用于把结果交给调用函数的代码。例如 return counts 会返回变量 counts 当前保存的值。执行 return 后，这一次函数调用结束。,不会。执行 return 后，当前这次函数调用结束，不会继续运行。
+t07,如何使用 asyncio 同时执行多个网络请求？,1,insufficient_evidence,提供的资料没有介绍 asyncio。,,"[04_files_p3] 使用 with open(""sample.txt"", ""r"", encoding=""utf-8"") as file: 打开文件后，可以在代码块中调用 file.read() 读取内容。离开 with 代码块时，文件会自动关闭，即使代码块中发生异常也会执行关闭操作。",提供的资料不足以回答这个问题。
+t08,PyTorch 中的 Adam 优化器如何更新参数？,1,insufficient_evidence,提供的资料没有介绍 PyTorch 或 Adam。,,[01_strings_p2] 字符串中的字符可以通过索引访问，第一个字符的索引是 0。切片可以取得字符串的一部分，例如 text[0:2] 表示从索引 0 开始，到索引 2 之前的内容。,提供的资料不足以回答这个问题。

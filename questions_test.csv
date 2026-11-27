@@ -1,0 +1,9 @@
+id,question,expected_action,reference_answer,evidence_id
+t01,text[0:2] 会包含索引为 2 的字符吗？,answer,不会；切片包含起始索引但不包含结束索引。,01_strings_p2
+t02,怎样取出列表最后一个元素并同时把它从列表中删除？,answer,使用 pop 方法；它删除并返回最后一个元素。,02_lists_p3
+t03,直接用方括号访问字典里不存在的键会发生什么？,answer,会引发 KeyError。,03_dictionaries_p3
+t04,打开一个已经存在的文件时选择 w 模式会怎样影响旧内容？,answer,原有内容会被清空。,04_files_p2
+t05,with 代码块里发生异常时文件还会关闭吗？,answer,会；离开 with 代码块时文件会自动关闭。,04_files_p3
+t06,执行 return 后当前这次函数调用还会继续运行吗？,answer,不会；执行 return 后当前函数调用结束。,05_functions_p2
+t07,如何使用 asyncio 同时执行多个网络请求？,insufficient_evidence,提供的资料没有介绍 asyncio。,
+t08,PyTorch 中的 Adam 优化器如何更新参数？,insufficient_evidence,提供的资料没有介绍 PyTorch 或 Adam。,

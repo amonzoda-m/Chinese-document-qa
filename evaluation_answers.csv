@@ -1,0 +1,21 @@
+﻿id,question,top_k,expected_action,reference_answer,evidence_id,context,model_answer
+q01,字符串中的第一个字符对应哪个索引？,1,answer,第一个字符的索引是 0。,01_strings_p2,[01_strings_p2] 字符串中的字符可以通过索引访问，第一个字符的索引是 0。切片可以取得字符串的一部分，例如 text[0:2] 表示从索引 0 开始，到索引 2 之前的内容。,字符串中的第一个字符对应索引 0。
+q02,"为什么不能通过 text[0] = ""我"" 修改字符串？",1,answer,字符串是不可变对象，不能通过索引赋值来修改其中一个字符。,01_strings_p3,"[01_strings_p3] 字符串是不可变对象，因此不能通过 text[0] = ""我"" 修改其中一个字符。需要改变文本时，可以组合字符串并把结果赋给变量。","因为字符串是不可变对象，因此不能通过 text[0] = ""我"" 修改其中一个字符。需要改变文本时，可以组合字符串并把结果赋给变量。"
+q03,append 和 extend 在添加元素时有什么区别？,1,answer,append 添加一个元素；extend 把可迭代对象中的元素逐个添加。,02_lists_p2,"[02_lists_p2] words.append(""文本"") 会把一个元素添加到列表末尾。words.extend([""分析"", ""统计""]) 会把给定可迭代对象中的元素逐个添加到列表中。",append 会将一个元素添加到列表末尾，而 extend 会将可迭代对象中的每个元素逐个添加到列表中。
+q04,执行 result = words.sort() 后，result 和 words 分别是什么情况？,1,answer,result 是 None；words 保存原地排序后的列表。,02_lists_p3,[02_lists_p3] words.pop() 会删除并返回最后一个元素。words.sort() 对原列表进行排序，返回值是 None。因此执行 result = words.sort() 后，result 的值是 None，排序结果保存在 words 中。,"执行 result = words.sort() 后：
+
+- result 的值是 None，因为 sort() 方法不返回值，而是直接修改原列表。
+- words 是被排序后的列表，排序结果保存在 words 中。
+
+依据：[02_lists_p3]"
+q05,word in counts 检查的是字典的键还是值？,1,answer,检查 word 是否为字典中的键。,03_dictionaries_p2,[03_dictionaries_p2] word in counts 检查的是 word 是否为字典中的键。若一个词第一次出现，可以执行 counts[word] = 1；若它已经存在，可以执行 counts[word] += 1。,word in counts 检查的是字典的键。
+q06,"如果字典没有“未知词”这个键，counts.get(""未知词"", 0) 返回什么？",1,answer,返回 0。,03_dictionaries_p3,"[03_dictionaries_p3] counts[""未知词""] 在键不存在时会引发 KeyError。counts.get(""未知词"", 0) 在键不存在时返回指定的默认值 0。",0
+q07,想保留文件原来的内容并在末尾继续写入，应该使用什么模式？,1,answer,"使用 ""a"" 模式。",04_files_p2,"[04_files_p2] 模式 ""r"" 用于读取文件。模式 ""w"" 用于写入文件，如果文件已经存在，它会先清空原有内容。模式 ""a"" 用于在文件末尾追加内容。","应该使用模式 ""a""。"
+q08,函数执行结束但没有执行 return 时，返回什么？,1,answer,返回 None。,05_functions_p3,[05_functions_p3] 函数运行到末尾而没有执行 return 时，会返回 None。print() 用于显示内容，所以只在函数里打印结果，并不等同于返回该结果。,函数执行结束但没有执行 return 时，会返回 None。
+q09,jieba 的中文分词具体使用哪些算法？,1,insufficient_evidence,提供的五份文档没有介绍 jieba 分词算法，无法根据这些文档回答。,,"[04_files_p3] 使用 with open(""sample.txt"", ""r"", encoding=""utf-8"") as file: 打开文件后，可以在代码块中调用 file.read() 读取内容。离开 with 代码块时，文件会自动关闭，即使代码块中发生异常也会执行关闭操作。",提供的资料不足以回答这个问题。
+q10,如何使用 pandas 的 read_csv 函数读取 CSV 文件？,1,insufficient_evidence,提供的五份文档没有介绍 pandas 或 read_csv，无法根据这些文档回答。,,"[04_files_p3] 使用 with open(""sample.txt"", ""r"", encoding=""utf-8"") as file: 打开文件后，可以在代码块中调用 file.read() 读取内容。离开 with 代码块时，文件会自动关闭，即使代码块中发生异常也会执行关闭操作。",提供的资料不足以回答这个问题。
+q11,想把一批数据逐个加入现有列表，应选择哪个方法？,1,answer,使用 extend 方法把可迭代对象中的元素逐个添加到列表中,02_lists_p2,"[02_lists_p2] words.append(""文本"") 会把一个元素添加到列表末尾。words.extend([""分析"", ""统计""]) 会把给定可迭代对象中的元素逐个添加到列表中。","应选择方法：words.extend([""分析"", ""统计""])。"
+q12,怎样写日志才能让昨天的记录不被今天的内容覆盖？,1,answer,使用追加模式 a 在文件末尾写入并保留已有内容,04_files_p2,"[04_files_p2] 模式 ""r"" 用于读取文件。模式 ""w"" 用于写入文件，如果文件已经存在，它会先清空原有内容。模式 ""a"" 用于在文件末尾追加内容。","使用模式 ""a"" 写入文件，可以在文件末尾追加内容，不会覆盖原有内容。因此，使用 ""a"" 模式写日志可以确保昨天的记录不被今天的内容覆盖。
+
+引用段落编号：[04_files_p2]"
+q13,一个函数运行完了，却没有给出返回值，调用者会得到什么？,1,answer,返回 None。,05_functions_p3,[05_functions_p3] 函数运行到末尾而没有执行 return 时，会返回 None。print() 用于显示内容，所以只在函数里打印结果，并不等同于返回该结果。,调用者会得到 None。
